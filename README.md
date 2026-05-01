@@ -1,2 +1,12 @@
-# ai-job-alert-bot-n8n
-24/7 Job Alert Bot Using n8n + Groq AI + AWS EC2 + Docker
+# AI Job Alert Bot - Cloud DevOps Project 🤖
+
+**24/7 Automated Gmail → Groq AI → Telegram workflow on AWS EC2**
+
+### 🚀 Problem → Solution
+Manual job hunting = Checking Gmail every hour + 5 hrs/week wasted. 
+**Solution**: Automated pipeline that scans emails 24/7 and sends instant Telegram alerts.
+
+### 🛠️ Tech Stack
+`AWS EC2` `Docker` `n8n` `Groq AI` `Gmail API` `Telegram Bot API` `Ubuntu`
+
+### ⚙️ Architecture
